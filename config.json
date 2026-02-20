@@ -1,0 +1,10 @@
+{
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "rate": 4.5,
+    "min_robux": 500,
+    "ltc_address": "YOUR_LTC_ADDRESS_HERE",
+    "staff_role_id": "YOUR_STAFF_ROLE_ID_HERE",
+    "vouch_channel_id": "YOUR_VOUCH_CHANNEL_ID_HERE",
+    "stock_channel_id": "YOUR_STOCK_CHANNEL_ID_HERE",
+    "stock": 0
+}
